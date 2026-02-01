@@ -1,0 +1,38 @@
+﻿[
+    {
+        "Events":  500000,
+        "AdditionalKB":  8,
+        "CustomBytes":  9216,
+        "CreateMs":  "4592.98",
+        "SortMs":  "966.62",
+        "TotalMs":  "5579.21",
+        "HeapAfterAlloc":  "4.51 GB",
+        "ApproxHeapPerEvent":  "9.45 KB",
+        "Status":  "OK",
+        "Notes":  ""
+    },
+    {
+        "Events":  1000000,
+        "AdditionalKB":  4,
+        "CustomBytes":  5120,
+        "CreateMs":  "6573.43",
+        "SortMs":  "2412.63",
+        "TotalMs":  "9003.80",
+        "HeapAfterAlloc":  "5.20 GB",
+        "ApproxHeapPerEvent":  "5.45 KB",
+        "Status":  "OK",
+        "Notes":  ""
+    },
+    {
+        "Events":  1000000,
+        "AdditionalKB":  8,
+        "CustomBytes":  9216,
+        "CreateMs":  "11699.16",
+        "SortMs":  "2820.15",
+        "TotalMs":  "14537.08",
+        "HeapAfterAlloc":  "9.03 GB",
+        "ApproxHeapPerEvent":  "9.46 KB",
+        "Status":  "OK",
+        "Notes":  ""
+    }
+]
